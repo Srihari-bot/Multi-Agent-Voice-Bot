@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+pydantic
+requests
+python-dotenv
+PyPDF2
+chromadb
+sentence-transformers
+numpy
+langchain-text-splitters
+langchain-community
+groq
+elevenlabs
+aiofiles
+
